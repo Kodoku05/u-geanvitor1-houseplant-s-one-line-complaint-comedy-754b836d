@@ -8,6 +8,8 @@ joke instead of explaining it. 99 characters, inside the 1-160 gate.
 
 import os
 
+# Deterministic output: the same 99-character line on every run.
+
 LINE = (
     "Seven days without water, and the cactus just sent a casserole. "
     "The cactus. He drinks twice a year."
